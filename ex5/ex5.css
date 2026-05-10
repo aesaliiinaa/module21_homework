@@ -1,0 +1,12 @@
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.error {
+    color: red;
+}
+
+.loading {
+    color: blue;
+}

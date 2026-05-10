@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Картинки</title>
+    <link rel="stylesheet" href="ex6.css">
+</head>
+<body>
+    <h1>Галерея изображений</h1>
+    <div>
+        <label>Номер страницы (1-10):</label>
+        <input type="number" id="pageInput" min="1" max="10">
+    </div>
+    <div>
+        <label>Лимит (1-10):</label>
+        <input type="number" id="limitInput" min="1" max="10">
+    </div>
+    <button id="requestBtn">Запрос</button>
+    <div id="error"></div>
+    <div id="images"></div>
+    <script src="ex6.js"></script>
+</body>
+</html>
